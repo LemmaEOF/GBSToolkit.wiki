@@ -120,7 +120,7 @@ A file comprising the info for all the background images in the game.
   - `filename`: The filename of this background.
   - `timestamp`: The timestamp at which this file was last edited.
 
-## sprite-sheets.kdl
+## `sprite-sheets.kdl`
 A file comprising the info for all the sprite sheets in the game.
 
 *Please keep in mind that this will be restructured in GB Studio V3.*
