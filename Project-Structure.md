@@ -110,7 +110,7 @@ The main project metadata file for the project.
 ## `backgrounds.kdl`
 A file comprising the info for all the background images in the game.
 
-## Properties
+### Properties
 - `<background name>`: The name of this background, for use in scene `meta.kdl` files.
   - `id`: The UUID of this background.
   - `width`: How many tiles wide this background is.
